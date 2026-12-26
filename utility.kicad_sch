@@ -1537,7 +1537,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "5b330b73-990d-5687-b8e6-d3074978221c")
 		(property "Reference" "U8"
 			(at 45.72 49.53 0)
@@ -1781,7 +1781,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "cb0afb31-28ca-5018-b7e9-ba670feb17ed")
 		(property "Reference" "C60"
 			(at 85.09 38.1 0)
@@ -1881,7 +1881,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "4abedc5e-b517-5185-9453-7f1bb29e4cae")
 		(property "Reference" "C61"
 			(at 97.79 38.1 0)
@@ -1981,7 +1981,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "cbcfdb2e-1501-5f6a-aedc-fdc182cb75bd")
 		(property "Reference" "U9"
 			(at 134.62 44.45 0)
@@ -2163,7 +2163,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "0f5cdd36-6dfd-52dc-9dba-860c15099208")
 		(property "Reference" "C62"
 			(at 171.45 38.1 0)
@@ -2263,7 +2263,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "901b4f87-1601-5f32-8e58-aca7748bfa6f")
 		(property "Reference" "C63"
 			(at 184.15 38.1 0)
@@ -2363,7 +2363,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "4229422f-3869-5556-a2f6-af8da62135d6")
 		(property "Reference" "R60"
 			(at 196.85 40.64 0)
@@ -2463,7 +2463,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "b8a54e4a-afad-5f1c-a35a-63299d314f83")
 		(property "Reference" "U10"
 			(at 233.68 44.45 0)
@@ -2683,7 +2683,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "5f304599-25c7-529c-b3e1-a3788ebe8ab6")
 		(property "Reference" "C64"
 			(at 269.24 38.1 0)
@@ -2783,7 +2783,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "2d65b927-65fc-5d94-b9c4-9f85686bc056")
 		(property "Reference" "C65"
 			(at 281.94 38.1 0)
@@ -2883,7 +2883,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "2511d927-0348-584b-902b-17bc52c3d903")
 		(property "Reference" "C66"
 			(at 295.91 40.64 0)
@@ -2983,7 +2983,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e36e1e4a-1127-5ddc-9f12-4a526a69a40d")
 		(property "Reference" "M1"
 			(at 308.61 40.64 0)

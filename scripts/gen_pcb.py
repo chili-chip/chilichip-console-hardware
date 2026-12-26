@@ -12,7 +12,7 @@ import pcbnew
 
 sys.path.insert(0, os.path.dirname(__file__))
 from sexpr import parse  # noqa: E402
-from design import NO_BOM  # noqa: E402
+from design import NO_BOM, NOT_FITTED  # noqa: E402
 
 OUT = "chilichip-console.kicad_pcb"
 OX, OY = 100.0, 100.0
@@ -161,6 +161,7 @@ def main(net_path):
             m = pcbnew.FP_3DMODEL(); m.m_Filename = "${KIPRJMOD}/3d-models/rpi_rmc20452t.step"; fp.Models().append(m)
         if ref in NO_BOM or ref.startswith("TP"):
             fp.SetExcludedFromBOM(True); fp.SetExcludedFromPosFiles(True)
+        fp.SetDNP(ref in NOT_FITTED)
         board.Add(fp)
         for pad in fp.Pads():
             n = c["nets"].get(pad.GetNumber())

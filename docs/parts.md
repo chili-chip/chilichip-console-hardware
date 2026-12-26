@@ -1,6 +1,6 @@
 # Parts list
 
-Generated from `scripts/design.py` with `python3 scripts/bom.py`. LCSC numbers were checked on lcsc.com on 26 Dec 2026. "To source" means the part is not sold there.
+Generated from `scripts/design.py` with `python3 scripts/bom.py`. LCSC numbers were checked on lcsc.com on 26 Dec 2026.
 
 The button contacts (SW10 to SW13), test pads and the battery outline are copper or drawings only, so they are not in the list.
 
@@ -50,19 +50,21 @@ The button contacts (SW10 to SW13), test pads and the battery outline are copper
 | Audio | C40 | 1 | 10uF | `C_0603_1608Metric` | [C19702](https://www.lcsc.com/product-detail/C19702.html) |
 | Audio | C41 | 1 | 100nF | `C_0402_1005Metric` | [C1525](https://www.lcsc.com/product-detail/C1525.html) |
 | Audio | J4 | 1 | Speaker | `Molex_PicoBlade_53261-0271_1x02-1MP_P1.25mm_Horizontal` | [C177225](https://www.lcsc.com/product-detail/C177225.html) |
-| Radio | U7 | 1 | RM2 | `RMC20452T` | to source |
-| Radio | R50 | 1 | 470R | `R_0402_1005Metric` | [C25117](https://www.lcsc.com/product-detail/C25117.html) |
-| Radio | R51 | 1 | 10k | `R_0402_1005Metric` | [C25744](https://www.lcsc.com/product-detail/C25744.html) |
-| Radio | C50 | 1 | 10uF | `C_0603_1608Metric` | [C19702](https://www.lcsc.com/product-detail/C19702.html) |
-| Radio | C51 | 1 | 100nF | `C_0402_1005Metric` | [C1525](https://www.lcsc.com/product-detail/C1525.html) |
-| Utility | U8 | 1 | LSM6DS3TR-C | `LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y` | [C967633](https://www.lcsc.com/product-detail/C967633.html) |
-| Utility | C60, C61, C62, C63, C65 | 5 | 100nF | `C_0402_1005Metric` | [C1525](https://www.lcsc.com/product-detail/C1525.html) |
-| Utility | U9 | 1 | RV-3028-C7 | `MicroCrystal_C7_SON-8_1.5x3.2mm_P0.9mm` | [C3019759](https://www.lcsc.com/product-detail/C3019759.html) |
-| Utility | R60, R63 | 2 | 10k | `R_0402_1005Metric` | [C25744](https://www.lcsc.com/product-detail/C25744.html) |
-| Utility | U10 | 1 | DRV2605L | `TSSOP-10_3x3mm_P0.5mm` | [C527464](https://www.lcsc.com/product-detail/C527464.html) |
-| Utility | C64, C66 | 2 | 1uF | `C_0402_1005Metric` | [C52923](https://www.lcsc.com/product-detail/C52923.html) |
-| Utility | M1 | 1 | VZ43FC1B5640007L | `Motor_ERM_SMD_Vybronics_VZ43FC1B` | to source |
 | Utility | R61, R62 | 2 | 4.7k | `R_0402_1005Metric` | [C25900](https://www.lcsc.com/product-detail/C25900.html) |
+| Utility | R63 | 1 | 10k | `R_0402_1005Metric` | [C25744](https://www.lcsc.com/product-detail/C25744.html) |
+
+## Not fitted
+
+These parts have a place on the board, but the factory leaves them out. They are for radio, motion, rumble and the clock. Leaving them out saves about €10.50 per console, and no game needs them today.
+
+| Refs | Part |
+|---|---|
+| U7, C50, C51, R50, R51 | Raspberry Pi RM2 (SC1169, from DigiKey), Wi-Fi and Bluetooth |
+| U8, C60, C61 | LSM6DS3TR-C, motion |
+| U9, C62, C63, R60 | RV-3028-C7, clock |
+| U10, C64, C65, C66, M1 | DRV2605L and Vybronics VZ43FC1B5640007L, rumble |
+
+R61 to R63 are fitted. They keep the I²C lines quiet, so the firmware sees that nothing is there and hides these features.
 
 ## Not on the board
 
@@ -70,17 +72,8 @@ The button contacts (SW10 to SW13), test pads and the battery outline are copper
 |---|---|---|
 | ER-TFT020-3 2.0" TFT | Casing frame, FPC into J3 | [buydisplay](https://www.buydisplay.com/) |
 | 502540 LiPo with protection board and PicoBlade plug | Back, into J2 | Several sellers; check the plug polarity |
-| Speaker (as today) | Casing, into J4 | |
+| Speaker, 15 × 11 × 3 mm, 8 Ω, CUI CMS-15113-078L100 | Casing, on its edge below the board, sound holes in the bottom edge. Into J4 | Same speaker as Chili Loop. Needs a PicoBlade plug |
 | GBA silicone pads and caps | Front, over SW10 to SW13 | GBA replacement parts |
-
-## To source
-
-We found no LCSC number for these two. Buy them and send them to the factory, or use the factory's parts ordering service.
-
-| Ref | Part | Where |
-|---|---|---|
-| U7 | Raspberry Pi RM2, SC1169 | [DigiKey](https://www.digikey.de/en/products/detail/raspberry-pi/SC1169/26763182). Not needed for a board without radio |
-| M1 | Vybronics VZ43FC1B5640007L | [DigiKey 12323649](https://www.digikey.com/en/products/detail/vybronics-inc/VZ43FC1B5640007L/12323649) |
 
 ## Watch the stock
 
@@ -89,7 +82,6 @@ Stock on lcsc.com on 26 Dec 2026. The factory (JLCPCB) keeps its own stock, so c
 | Ref | Part | Stock | What to do |
 |---|---|---|---|
 | L1 | Abracon AOTA-B201610S3R3-101-T | 0 | Keep this part, Raspberry Pi specifies it for the RP2350. [DigiKey](https://www.digikey.de/en/products/detail/abracon-llc/AOTA-B201610S3R3-101-T/25621527) sells it |
-| U9 | RV-3028-C7 | 0 | Only needed if the board has a clock |
 | L2 | Cybermax CMLO252012F1R5MTT, 3.17 A | 340 | Enough for prototypes. For a big batch pick another 1.5 µH, 2.5 × 2.0 mm part with at least 1.5 A |
 | J3 | Hirose FH12-14S-0.5SH(55) | 3,039 | Fine |
 | U2 | W25Q128JVSIQ | 8,951 | C97521 has no stock, so the list uses C113767. It is the same chip |

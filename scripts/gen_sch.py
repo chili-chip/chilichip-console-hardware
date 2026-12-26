@@ -121,7 +121,8 @@ def sheet(key, title, parts, page):
         power = ref.startswith("#")
         inst = ["symbol", ["lib_id", f'"{lib_id}"'], ["at", f"{sx:g}", f"{sy:g}", "0"], ["unit", "1"],
                 ["exclude_from_sim", "no"], ["in_bom", "no" if power or ref.startswith("TP") or ref in design.NO_BOM else "yes"],
-                ["on_board", "no" if power else "yes"], ["dnp", "no"], ["uuid", uid(key, ref)],
+                ["on_board", "no" if power else "yes"], ["dnp", "yes" if ref in design.NOT_FITTED else "no"],
+                ["uuid", uid(key, ref)],
                 prop("Reference", ref, sx, sy - 3.81, power), prop("Value", val, sx, sy + 3.81),
                 prop("Footprint", fp, sx, sy, True), prop("Datasheet", "", sx, sy, True),
                 prop("Description", "", sx, sy, True)]

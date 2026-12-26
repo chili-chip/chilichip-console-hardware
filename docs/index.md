@@ -26,9 +26,9 @@ One PCB with the whole console on it. It merges the main board and every module 
 | Flash | 16 MB, Winbond W25Q128JV |
 | Screen | 2.0" 320 × 240 IPS TFT, buydisplay ER-TFT020-3 (ST7789), on a 14-pin FPC connector |
 | Audio | MAX98357A I²S class D amplifier, speaker on a PicoBlade connector |
-| Radio | Raspberry Pi Radio Module 2 (CYW43439): Wi-Fi 4 and Bluetooth 5.2 |
-| Sensors | LSM6DS3TR-C IMU, RV-3028-C7 real-time clock |
-| Haptics | DRV2605L driver and a Vybronics SMD ERM motor |
+| Radio | Place for a Raspberry Pi Radio Module 2 (Wi-Fi 4 and Bluetooth 5.2), [not fitted](parts.md#not-fitted) |
+| Sensors | Place for an LSM6DS3TR-C IMU and an RV-3028-C7 clock, [not fitted](parts.md#not-fitted) |
+| Haptics | Place for a DRV2605L driver and a motor, [not fitted](parts.md#not-fitted) |
 | Buttons | D-pad, A, B, X, Y, Start, Select: GBA rubber-dome pads on the PCB |
 | Power | USB-C, MCP73831 LiPo charger (300 mA), TPS63031 3.3 V buck-boost |
 | Battery | 502540 LiPo, 5 × 25 × 40 mm, about 400 mAh, on a PicoBlade plug |

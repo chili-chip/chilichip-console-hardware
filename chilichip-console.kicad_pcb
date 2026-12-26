@@ -165,7 +165,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/2511d927-0348-584b-902b-17bc52c3d903")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -805,7 +805,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/5b330b73-990d-5687-b8e6-d3074978221c")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.61 1.36)
@@ -1284,7 +1284,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/cbcfdb2e-1501-5f6a-aedc-fdc182cb75bd")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.86 -1.935)
@@ -1825,7 +1825,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/cb0afb31-28ca-5018-b7e9-ba670feb17ed")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -5114,7 +5114,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/901b4f87-1601-5f32-8e58-aca7748bfa6f")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -5899,7 +5899,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/4abedc5e-b517-5185-9453-7f1bb29e4cae")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -6059,7 +6059,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/2d65b927-65fc-5d94-b9c4-9f85686bc056")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -6379,7 +6379,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/b8a54e4a-afad-5f1c-a35a-63299d314f83")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.61 -1.61)
@@ -7610,7 +7610,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/4229422f-3869-5556-a2f6-af8da62135d6")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.153641 -0.38)
@@ -9272,7 +9272,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/5f304599-25c7-529c-b3e1-a3788ebe8ab6")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -9432,7 +9432,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/0f5cdd36-6dfd-52dc-9dba-860c15099208")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -13690,7 +13690,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/e36e1e4a-1127-5ddc-9f12-4a526a69a40d")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.37 6.62)
@@ -16379,7 +16379,7 @@
 			)
 		)
 		(path "/1564a198-afdd-5044-8a58-7e19ca8173d8/4a097bee-5bf4-5bea-85a8-cdf334879e25")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -19177,7 +19177,7 @@
 			)
 		)
 		(path "/1564a198-afdd-5044-8a58-7e19ca8173d8/c0516b8d-5d91-5c80-a481-31a067567c09")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.153641 -0.38)
@@ -20323,7 +20323,7 @@
 			)
 		)
 		(path "/1564a198-afdd-5044-8a58-7e19ca8173d8/494d0e88-fb07-5f7c-9f08-58e6b6e5ef11")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -21437,7 +21437,7 @@
 			)
 		)
 		(path "/1564a198-afdd-5044-8a58-7e19ca8173d8/6595956f-d4f9-50b2-ae32-ec839f355748")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.153641 -0.38)
@@ -22299,7 +22299,7 @@
 			)
 		)
 		(path "/1564a198-afdd-5044-8a58-7e19ca8173d8/b0111f45-c710-55b5-a6c7-80aff1a99308")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.14058 -0.51)

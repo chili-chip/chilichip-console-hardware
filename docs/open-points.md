@@ -4,7 +4,7 @@ What is left before the first order.
 
 | # | Point | Status |
 |---|---|---|
-| 1 | Finish routing | 3 connections are open at U1 (RP2350): pin 39 and pin 23 to +1V1, pin 35 (GP23) to test pad TP4. Freerouting cannot reach them because the pins around them are full. Fix by hand in KiCad (push-and-shove router), or drop TP4 since GP23 is a spare |
+| 1 | Check the 1.1 V tracks on the first boards | All connections are routed. The last tracks to U1 pin 23 and pin 39 (+1V1) are 0.127 mm wide instead of 0.25 mm, because there is no space between the pins. Measure the voltage at TP6 with the processor busy |
 | 1a | Vias under the RM2 | Tented ground vias sit under the RM2 body (not under the antenna). Check this against the RM2 datasheet before ordering |
 | 2 | LCSC numbers for U5, L1, L2, J3, R30 | See the [parts list](parts.md#to-source) |
 | 3 | Flash stock | C97521 shows 0 in stock today |

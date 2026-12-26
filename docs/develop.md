@@ -29,7 +29,7 @@ python3 scripts/route.py /path/to/freerouting-1.9.0.jar   # autoroute (needs Jav
 kicad-cli pcb drc --schematic-parity chilichip-console.kicad_pcb
 ```
 
-Freerouting does not give the same result every run. The committed board needed a second pass on a few nets: rip up their tracks, export the DSN from the routed board, route again and import. Check DRC after every run.
+Freerouting does not give the same result every run. The committed board needed a second pass: rip up a few nets, export the DSN from the routed board, route again and import. The last nets around U1 (+1V1, GP23 and the tracks next to them) were then rerouted on the finished board. **Running the scripts again loses this work**, so make small routing changes in KiCad. Check DRC after every change.
 
 ```mermaid
 flowchart LR

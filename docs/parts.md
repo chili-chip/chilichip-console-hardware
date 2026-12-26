@@ -1,19 +1,19 @@
 # Parts list
 
-Generated from `scripts/design.py` with `python3 scripts/bom.py`. LCSC numbers were checked on lcsc.com on 27 Nov 2026. "To source" means the part is not stocked there or the number is not picked yet.
+Generated from `scripts/design.py` with `python3 scripts/bom.py`. LCSC numbers were checked on lcsc.com on 26 Dec 2026. "To source" means the part is not sold there.
 
 The button contacts (SW10 to SW13), test pads and the battery outline are copper or drawings only, so they are not in the list.
 
 | Block | Refs | Qty | Value | Footprint | LCSC |
 |---|---|---|---|---|---|
 | MCU | U1 | 1 | RP2350A | `QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm_ThermalVias` | [C42411118](https://www.lcsc.com/product-detail/C42411118.html) |
-| MCU | U2 | 1 | W25Q128JVSIQ | `SOIC-8_5.3x5.3mm_P1.27mm` | [C97521](https://www.lcsc.com/product-detail/C97521.html) |
+| MCU | U2 | 1 | W25Q128JVSIQ | `SOIC-8_5.3x5.3mm_P1.27mm` | [C113767](https://www.lcsc.com/product-detail/C113767.html) |
 | MCU | R1 | 1 | 10k | `R_0402_1005Metric` | [C25744](https://www.lcsc.com/product-detail/C25744.html) |
 | MCU | C1, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16 | 11 | 100nF | `C_0402_1005Metric` | [C1525](https://www.lcsc.com/product-detail/C1525.html) |
 | MCU | Y1 | 1 | 12MHz | `Crystal_SMD_3225-4Pin_3.2x2.5mm` | [C9002](https://www.lcsc.com/product-detail/C9002.html) |
 | MCU | R2, R6, R7 | 3 | 1k | `R_0402_1005Metric` | [C11702](https://www.lcsc.com/product-detail/C11702.html) |
 | MCU | C2, C3 | 2 | 15pF | `C_0402_1005Metric` | [C1548](https://www.lcsc.com/product-detail/C1548.html) |
-| MCU | L1 | 1 | 3.3uH | `L_Abracon_AOTA-B201610S` | to source |
+| MCU | L1 | 1 | 3.3uH | `L_Abracon_AOTA-B201610S` | [C42411119](https://www.lcsc.com/product-detail/C42411119.html) |
 | MCU | R3 | 1 | 33R | `R_0402_1005Metric` | [C25105](https://www.lcsc.com/product-detail/C25105.html) |
 | MCU | C4, C5, C6 | 3 | 4.7uF | `C_0402_1005Metric` | [C23733](https://www.lcsc.com/product-detail/C23733.html) |
 | MCU | C17 | 1 | 10uF | `C_0603_1608Metric` | [C19702](https://www.lcsc.com/product-detail/C19702.html) |
@@ -26,23 +26,23 @@ The button contacts (SW10 to SW13), test pads and the battery outline are copper
 | Power | C20, C22 | 2 | 10uF 25V | `C_0805_2012Metric` | [C15850](https://www.lcsc.com/product-detail/C15850.html) |
 | Power | U4 | 1 | MCP73831T-2ACI/OT | `SOT-23-5` | [C424093](https://www.lcsc.com/product-detail/C424093.html) |
 | Power | R12 | 1 | 3.3k | `R_0402_1005Metric` | [C25890](https://www.lcsc.com/product-detail/C25890.html) |
-| Power | C21 | 1 | 4.7uF 16V | `C_0603_1608Metric` | [C19666](https://www.lcsc.com/product-detail/C19666.html) |
+| Power | C21 | 1 | 4.7uF 16V | `C_0603_1608Metric` | [C69335](https://www.lcsc.com/product-detail/C69335.html) |
 | Power | D1 | 1 | Red | `LED_0603_1608Metric` | [C2286](https://www.lcsc.com/product-detail/C2286.html) |
 | Power | R13 | 1 | 1k | `R_0402_1005Metric` | [C11702](https://www.lcsc.com/product-detail/C11702.html) |
 | Power | D2 | 1 | B5819W | `D_SOD-123` | [C8598](https://www.lcsc.com/product-detail/C8598.html) |
 | Power | Q1 | 1 | AO3401A | `SOT-23` | [C15127](https://www.lcsc.com/product-detail/C15127.html) |
 | Power | R14, R16, R17 | 3 | 100k | `R_0402_1005Metric` | [C25741](https://www.lcsc.com/product-detail/C25741.html) |
 | Power | J2 | 1 | Battery | `Molex_PicoBlade_53261-0271_1x02-1MP_P1.25mm_Horizontal` | [C177225](https://www.lcsc.com/product-detail/C177225.html) |
-| Power | U5 | 1 | TPS63031DSKR | `WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm_ThermalVias` | to source |
-| Power | L2 | 1 | 1.5uH | `L_APV_ANR252012` | to source |
+| Power | U5 | 1 | TPS63031DSKR | `WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm_ThermalVias` | [C15516](https://www.lcsc.com/product-detail/C15516.html) |
+| Power | L2 | 1 | 1.5uH | `L_APV_ANR252012` | [C438923](https://www.lcsc.com/product-detail/C438923.html) |
 | Power | C23 | 1 | 100nF | `C_0402_1005Metric` | [C1525](https://www.lcsc.com/product-detail/C1525.html) |
 | Power | C24, C25 | 2 | 22uF | `C_0805_2012Metric` | [C45783](https://www.lcsc.com/product-detail/C45783.html) |
 | Power | R15 | 1 | 200k | `R_0402_1005Metric` | [C25764](https://www.lcsc.com/product-detail/C25764.html) |
 | Power | R18 | 1 | 150k | `R_0402_1005Metric` | [C25755](https://www.lcsc.com/product-detail/C25755.html) |
-| Display | J3 | 1 | FH12-14S-0.5SH | `Hirose_FH12-14S-0.5SH_1x14-1MP_P0.50mm_Horizontal` | to source |
+| Display | J3 | 1 | FH12-14S-0.5SH | `Hirose_FH12-14S-0.5SH_1x14-1MP_P0.50mm_Horizontal` | [C5378715](https://www.lcsc.com/product-detail/C5378715.html) |
 | Display | C30 | 1 | 100nF | `C_0402_1005Metric` | [C1525](https://www.lcsc.com/product-detail/C1525.html) |
-| Display | C31 | 1 | 4.7uF 16V | `C_0603_1608Metric` | [C19666](https://www.lcsc.com/product-detail/C19666.html) |
-| Display | R30 | 1 | 6.8R | `R_0603_1608Metric` | to source |
+| Display | C31 | 1 | 4.7uF 16V | `C_0603_1608Metric` | [C69335](https://www.lcsc.com/product-detail/C69335.html) |
+| Display | R30 | 1 | 6.8R | `R_0603_1608Metric` | [C23214](https://www.lcsc.com/product-detail/C23214.html) |
 | Display | Q2 | 1 | AO3400A | `SOT-23` | [C20917](https://www.lcsc.com/product-detail/C20917.html) |
 | Display | R31 | 1 | 100k | `R_0402_1005Metric` | [C25741](https://www.lcsc.com/product-detail/C25741.html) |
 | Audio | U6 | 1 | MAX98357A | `TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm_ThermalVias` | [C910544](https://www.lcsc.com/product-detail/C910544.html) |
@@ -75,13 +75,21 @@ The button contacts (SW10 to SW13), test pads and the battery outline are copper
 
 ## To source
 
-| Ref | Part | Note |
+We found no LCSC number for these two. Buy them and send them to the factory, or use the factory's parts ordering service.
+
+| Ref | Part | Where |
 |---|---|---|
-| U5 | TI TPS63031DSKR | Pick an LCSC number before ordering |
-| L1 | Abracon AOTA-B201610S3R3-101-T | The part Raspberry Pi specifies for the RP2350 switcher. Keep it |
-| L2 | 1.5 µH, 2.5 × 2.0 mm, Isat ≥ 1.5 A | Any power inductor with this footprint |
-| J3 | Hirose FH12-14S-0.5SH(55) | Same as the display module |
-| R30 | 6.8 Ω 0603 | Same as the display module |
-| U7 | Raspberry Pi RM2 | Raspberry Pi resellers, or consign to JLCPCB |
-| M1 | Vybronics VZ43FC1B5640007L | Digi-Key 12323649, consign to JLCPCB |
-| U2 | W25Q128JVSIQ | C97521 shows no stock today; check again or use the USON version |
+| U7 | Raspberry Pi RM2, SC1169 | [DigiKey](https://www.digikey.de/en/products/detail/raspberry-pi/SC1169/26763182). Not needed for a board without radio |
+| M1 | Vybronics VZ43FC1B5640007L | [DigiKey 12323649](https://www.digikey.com/en/products/detail/vybronics-inc/VZ43FC1B5640007L/12323649) |
+
+## Watch the stock
+
+Stock on lcsc.com on 26 Dec 2026. The factory (JLCPCB) keeps its own stock, so check there too before ordering.
+
+| Ref | Part | Stock | What to do |
+|---|---|---|---|
+| L1 | Abracon AOTA-B201610S3R3-101-T | 0 | Keep this part, Raspberry Pi specifies it for the RP2350. [DigiKey](https://www.digikey.de/en/products/detail/abracon-llc/AOTA-B201610S3R3-101-T/25621527) sells it |
+| U9 | RV-3028-C7 | 0 | Only needed if the board has a clock |
+| L2 | Cybermax CMLO252012F1R5MTT, 3.17 A | 340 | Enough for prototypes. For a big batch pick another 1.5 µH, 2.5 × 2.0 mm part with at least 1.5 A |
+| J3 | Hirose FH12-14S-0.5SH(55) | 3,039 | Fine |
+| U2 | W25Q128JVSIQ | 8,951 | C97521 has no stock, so the list uses C113767. It is the same chip |

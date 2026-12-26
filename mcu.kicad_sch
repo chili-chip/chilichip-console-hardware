@@ -3495,7 +3495,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C97521"
+		(property "LCSC" "C113767"
 			(at 132.08 50.8 0)
 			(effects
 				(font
@@ -4303,7 +4303,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C42411119"
 			(at 247.65 44.45 0)
 			(effects
 				(font

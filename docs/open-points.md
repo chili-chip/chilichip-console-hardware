@@ -6,11 +6,11 @@ What is left before the first order.
 |---|---|---|
 | 1 | Check the 1.1 V tracks on the first boards | All connections are routed. The last tracks to U1 pin 23 and pin 39 (+1V1) are 0.127 mm wide instead of 0.25 mm, because there is no space between the pins. Measure the voltage at TP6 with the processor busy |
 | 1a | Vias under the RM2 | Tented ground vias sit under the RM2 body (not under the antenna). Check this against the RM2 datasheet before ordering |
-| 2 | LCSC numbers for U5, L1, L2, J3, R30 | See the [parts list](parts.md#to-source) |
-| 3 | Flash stock | C97521 shows 0 in stock today |
+| 2 | Parts with low stock | All LCSC numbers are picked. L1 and U9 show 0 in stock and L2 only 340, see [parts list](parts.md#watch-the-stock) |
+| 3 | Radio and motion parts | Decide which parts the launch board has. U7 and M1 are bought outside LCSC |
 | 4 | Charge LED light pipe | D1 at (8, 2) on the front. The casing has a 1.6 mm frosted pipe over it; check the light on the first boards |
 | 5 | USB-C moved 1 mm left | Casing model: `USB_X` 19.3 → 18.3 |
-| 6 | Speaker position | J4 is at the right edge above the battery. Move it when the shell has a speaker spot |
+| 6 | Speaker position | J4 is at the right edge above the battery. Move it when the shell has a speaker spot. Proposal: a 15 × 11 × 3 mm speaker on its edge below the board, sound holes in the bottom edge of the case |
 | 7 | Radio range | Panel (y 5.7 to 40.3) is clear of the antenna keep-out. Test the range on the first boards |
 | 8 | Firmware board file | Same pins as main board v4 with the 2.0" TFT (`dbi_st7789_scaled`). GP24 USB sense is optional |
 | 9 | EU battery rule (issue #3) | The battery is on a plug and taped, so the user can replace it |

@@ -1,6 +1,6 @@
 # Board layout
 
-The board keeps the outline of main board v4 (50 × 83.9 mm, 2.5 mm corners, no holes for screws), so the Slab casing fits as it is. The only part that moves for the casing is the USB-C port: **1.0 mm to the left** (centre at x 18.3 mm instead of 19.3 mm) to clear the antenna keep-out.
+The board keeps the outline of main board v4 (50 × 83.9 mm, 2.5 mm corners, no holes for screws). The Slab casing needs two changes. Its cut corner gets smaller, 3 mm instead of 7 mm, because the board corner and the radio module (U7) reach into it. The USB-C port moves **1.0 mm to the left** (centre at x 18.3 mm instead of 19.3 mm) to clear the antenna keep-out.
 
 Coordinates below are in mm from the top-left corner, seen from the front.
 

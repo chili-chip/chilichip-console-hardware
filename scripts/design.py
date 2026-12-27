@@ -18,13 +18,13 @@ C0805 = "Capacitor_SMD:C_0805_2012Metric"
 TP = "TestPoint:TestPoint_Pad_D1.0mm"
 LOCAL = "chilichip-console"
 
-# LCSC part numbers, checked on lcsc.com 2026-11-27. Empty = not stocked or not checked yet.
+# LCSC part numbers, checked on lcsc.com 2026-12-26. Empty = not sold there.
 LCSC = {
     ("R", "10k"): "C25744", ("R", "1k"): "C11702", ("R", "33R"): "C25105", ("R", "27R"): "C25100",
     ("R", "5.1k"): "C25905", ("R", "3.3k"): "C25890", ("R", "100k"): "C25741", ("R", "200k"): "C25764",
-    ("R", "150k"): "C25755", ("R", "470R"): "C25117", ("R", "4.7k"): "C25900", ("R", "510k"): "C23192",
+    ("R", "150k"): "C25755", ("R", "470R"): "C25117", ("R", "4.7k"): "C25900", ("R", "510k"): "C23192", ("R", "6.8R"): "C23214",
     ("C", "100nF"): "C1525", ("C", "15pF"): "C1548", ("C", "4.7uF"): "C23733", ("C", "1uF"): "C52923",
-    ("C", "10uF"): "C19702", ("C", "10uF 25V"): "C15850", ("C", "22uF"): "C45783", ("C", "4.7uF 16V"): "C19666",
+    ("C", "10uF"): "C19702", ("C", "10uF 25V"): "C15850", ("C", "22uF"): "C45783", ("C", "4.7uF 16V"): "C69335",
 }
 
 
@@ -64,7 +64,7 @@ u1.update({"46": "VREG_AVDD", "47": "GND", "48": "VREG_LX", "61": "GND",
 # From Raspberry Pi's RP2350A minimal design R4 (reference/rp2350a-minimal).
 MCU = [
     ("U1", "MCU_RaspberryPi:RP2350A", "RP2350A", "Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm_ThermalVias", "C42411118", u1),
-    ("U2", "Memory_Flash:W25Q32JVSS", "W25Q128JVSIQ", "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm", "C97521",
+    ("U2", "Memory_Flash:W25Q32JVSS", "W25Q128JVSIQ", "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm", "C113767",
      {"1": "QSPI_SS", "2": "QSPI_SD1", "3": "QSPI_SD2", "4": "GND", "5": "QSPI_SD0", "6": "QSPI_SCLK", "7": "QSPI_SD3", "8": "+3V3"}),
     r("R1", "10k", "+3V3", "QSPI_SS"),
     c("C1", "100nF", "+3V3"),
@@ -73,7 +73,7 @@ MCU = [
     r("R2", "1k", "XOUT", "XTAL_OUT"),
     c("C2", "15pF", "XIN"), c("C3", "15pF", "XTAL_OUT"),
     # core regulator: internal switcher, 3.3 uH inductor, 1.1 V out
-    ("L1", "Device:L", "3.3uH", "Inductor_SMD:L_Abracon_AOTA-B201610S", "", {"1": "VREG_LX", "2": "+1V1"}),
+    ("L1", "Device:L", "3.3uH", "Inductor_SMD:L_Abracon_AOTA-B201610S", "C42411119", {"1": "VREG_LX", "2": "+1V1"}),
     r("R3", "33R", "+3V3", "VREG_AVDD"), c("C4", "4.7uF", "VREG_AVDD"),
     c("C5", "4.7uF", "+3V3"),  # VREG_VIN
     c("C6", "4.7uF", "+1V1"), c("C7", "100nF", "+1V1"), c("C8", "100nF", "+1V1"), c("C9", "100nF", "+1V1"),
@@ -114,10 +114,10 @@ POWER = [
     ("J2", "Connector_Generic:Conn_01x02", "Battery", "Connector_Molex:Molex_PicoBlade_53261-0271_1x02-1MP_P1.25mm_Horizontal", "C177225",
      {"1": "VBAT", "2": "GND"}),
     # 3.3 V buck-boost: keeps 3.3 V down to an almost empty cell
-    ("U5", "Regulator_Switching:TPS63030DSK", "TPS63031DSKR", "Package_SON:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm_ThermalVias", "",
+    ("U5", "Regulator_Switching:TPS63030DSK", "TPS63031DSKR", "Package_SON:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm_ThermalVias", "C15516",
      {"1": "+3V3", "2": "BB_L2", "3": "GND", "4": "BB_L1", "5": "VSYS", "6": "VSYS", "7": "GND", "8": "VSYS", "9": "GND",
       "10": "+3V3", "11": "GND"}),
-    ("L2", "Device:L", "1.5uH", "Inductor_SMD:L_APV_ANR252012", "", {"1": "BB_L1", "2": "BB_L2"}),
+    ("L2", "Device:L", "1.5uH", "Inductor_SMD:L_APV_ANR252012", "C438923", {"1": "BB_L1", "2": "BB_L2"}),
     c("C22", "10uF 25V", "VSYS", fp=C0805), c("C23", "100nF", "VSYS"),
     c("C24", "22uF", "+3V3", fp=C0805), c("C25", "22uF", "+3V3", fp=C0805),
     # Battery level (ADC3) and USB power sense
@@ -130,7 +130,7 @@ POWER = [
 # Sheet 3: 2.0" TFT (buydisplay ER-TFT020-3, ST7789). Same circuit as the TFT display module.
 DISPLAY = [
     ("J3", "Connector_Generic_MountingPin:Conn_01x14_MountingPin", "FH12-14S-0.5SH",
-     "Connector_FFC-FPC:Hirose_FH12-14S-0.5SH_1x14-1MP_P0.50mm_Horizontal", "",
+     "Connector_FFC-FPC:Hirose_FH12-14S-0.5SH_1x14-1MP_P0.50mm_Horizontal", "C5378715",
      {"1": None, "2": "GND", "3": "LED_K", "4": "LED_A", "5": "GND", "6": "DISP_RST", "7": "DISP_DC",
       "8": "DISP_DIN", "9": "DISP_CLK", "10": "+3V3", "11": "+3V3", "12": "DISP_CS", "13": "GND", "14": None,
       "MP": "GND"}),

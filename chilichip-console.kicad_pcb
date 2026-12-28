@@ -805,7 +805,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/5b330b73-990d-5687-b8e6-d3074978221c")
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.61 1.36)
@@ -1825,7 +1825,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/cb0afb31-28ca-5018-b7e9-ba670feb17ed")
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.107836 -0.36)
@@ -5899,7 +5899,7 @@
 			)
 		)
 		(path "/cfa8bb5e-4993-5688-b9d3-a4f20f05a4ba/4abedc5e-b517-5185-9453-7f1bb29e4cae")
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.107836 -0.36)

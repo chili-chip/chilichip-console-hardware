@@ -27,7 +27,7 @@ One PCB with the whole console on it. It merges the main board and every module 
 | Screen | 2.0" 320 × 240 IPS TFT, buydisplay ER-TFT020-3 (ST7789), on a 14-pin FPC connector |
 | Audio | MAX98357A I²S class D amplifier, speaker on a PicoBlade connector |
 | Radio | Place for a Raspberry Pi Radio Module 2 (Wi-Fi 4 and Bluetooth 5.2), [not fitted](parts.md#not-fitted) |
-| Sensors | Place for an LSM6DS3TR-C IMU and an RV-3028-C7 clock, [not fitted](parts.md#not-fitted) |
+| Sensors | LSM6DS3TR-C motion sensor for [tilt control](design.md#tilt-sensor). Place for an RV-3028-C7 clock, [not fitted](parts.md#not-fitted) |
 | Haptics | Place for a DRV2605L driver and a motor, [not fitted](parts.md#not-fitted) |
 | Buttons | D-pad, A, B, X, Y, Start, Select: GBA rubber-dome pads on the PCB |
 | Power | USB-C, MCP73831 LiPo charger (300 mA), TPS63031 3.3 V buck-boost |

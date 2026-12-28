@@ -57,6 +57,20 @@ Same as [main board v3/v4](https://hardware.chilichip.eu/console/pin-map/). New:
 | GP28 | `DISP_CS` | Panel CS | |
 | GP29 | `VSYS_SENSE` | R15/R16 divider, 200k / 100k | ADC3, one third of VSYS, as on the RP2350-Plus |
 
+## Tilt sensor
+
+U8 (LSM6DS3TR-C) tells games how the player holds the console. It is on the front, under the screen, at (42.5, 30.0).
+
+| Sensor axis | Points to |
+|---|---|
+| X | The right edge |
+| Y | The top edge |
+| Z | The player |
+
+The directions come from figure 1 of the [datasheet](https://www.st.com/resource/en/datasheet/lsm6ds3tr-c.pdf): pin 1 is at the top left of the chip on this board. If U8 is ever turned or moved to the back, change `32blit-pico/motion_logic.hpp` in [32blit-sdk](https://github.com/chili-chip/32blit-sdk) too.
+
+The I²C address is `0x6A`. The firmware uses only the accelerometer, which draws about 0.1 mA, and stops it when the console sleeps. It sets the interrupt pin to open drain, because U9 shares that line.
+
 ## Power
 
 ```mermaid

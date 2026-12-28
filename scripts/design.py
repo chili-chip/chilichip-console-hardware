@@ -202,9 +202,9 @@ SHEETS = [
 # Copper only, no part to buy or place (rubber-dome contacts)
 NO_BOM = {"SW10", "SW11", "SW12", "SW13"}
 
-# Radio, motion, rumble and clock: on the board, but not fitted at launch (Kacper, 2026-12-26).
-# The pull-ups R61 to R63 stay, so the firmware sees an empty bus and hides these features.
-NOT_FITTED = {"U7", "C50", "C51", "R50", "R51", "U8", "U9", "U10", "M1", "C60", "C61", "C62", "C63", "C64", "C65", "C66", "R60"}
+# Radio, rumble and clock: on the board, but not fitted at launch (Kacper, 2026-12-26).
+# The motion sensor U8 is fitted, for tilt control (Kacper, 2026-12-28).
+NOT_FITTED = {"U7", "C50", "C51", "R50", "R51", "U9", "U10", "M1", "C62", "C63", "C64", "C65", "C66", "R60"}
 
 # Nets that are rails: drawn as power symbols would be, and given a PWR_FLAG where nothing drives them.
 FLAGS = ["+1V1", "VREG_AVDD", "VSYS", "VBUS", "GND"]

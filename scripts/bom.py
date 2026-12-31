@@ -11,7 +11,7 @@ import design  # noqa: E402
 rows = OrderedDict()
 for key, name, title, parts in design.SHEETS:
     for ref, sym, val, fp, lcsc, _ in parts:
-        if ref.startswith(("TP", "#")) or ref in design.NO_BOM:
+        if ref.startswith(("TP", "#")) or ref in design.NO_BOM or ref in design.NOT_FITTED:
             continue
         k = (name, val, fp.split(":")[1], lcsc)
         rows.setdefault(k, []).append(ref)

@@ -50,21 +50,24 @@ The button contacts (SW10 to SW13), test pads and the battery outline are copper
 | Audio | C40 | 1 | 10uF | `C_0603_1608Metric` | [C19702](https://www.lcsc.com/product-detail/C19702.html) |
 | Audio | C41 | 1 | 100nF | `C_0402_1005Metric` | [C1525](https://www.lcsc.com/product-detail/C1525.html) |
 | Audio | J4 | 1 | Speaker | `Molex_PicoBlade_53261-0271_1x02-1MP_P1.25mm_Horizontal` | [C177225](https://www.lcsc.com/product-detail/C177225.html) |
+| Utility | U8 | 1 | LSM6DS3TR-C | `LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y` | [C967633](https://www.lcsc.com/product-detail/C967633.html) |
+| Utility | C60, C61 | 2 | 100nF | `C_0402_1005Metric` | [C1525](https://www.lcsc.com/product-detail/C1525.html) |
 | Utility | R61, R62 | 2 | 4.7k | `R_0402_1005Metric` | [C25900](https://www.lcsc.com/product-detail/C25900.html) |
 | Utility | R63 | 1 | 10k | `R_0402_1005Metric` | [C25744](https://www.lcsc.com/product-detail/C25744.html) |
 
 ## Not fitted
 
-These parts have a place on the board, but the factory leaves them out. They are for radio, motion, rumble and the clock. Leaving them out saves about €10.50 per console, and no game needs them today.
+These parts have a place on the board, but the factory leaves them out. They are for radio, rumble and the clock. Leaving them out saves about €9.70 per console, and no game needs them today.
 
 | Refs | Part |
 |---|---|
 | U7, C50, C51, R50, R51 | Raspberry Pi RM2 (SC1169, from DigiKey), Wi-Fi and Bluetooth |
-| U8, C60, C61 | LSM6DS3TR-C, motion |
 | U9, C62, C63, R60 | RV-3028-C7, clock |
 | U10, C64, C65, C66, M1 | DRV2605L and Vybronics VZ43FC1B5640007L, rumble |
 
-R61 to R63 are fitted. They keep the I²C lines quiet, so the firmware sees that nothing is there and hides these features.
+The motion sensor (U8, C60, C61) is fitted, so games can use [tilt](design.md#tilt-sensor). It adds about €0.80 per console.
+
+R61 to R63 are the pull-ups of the I²C bus the sensor uses. The firmware asks each chip on the bus if it is there, and hides rumble and the clock when they don't answer.
 
 ## Not on the board
 
@@ -83,5 +86,6 @@ Stock on lcsc.com on 26 Dec 2026. The factory (JLCPCB) keeps its own stock, so c
 |---|---|---|---|
 | L1 | Abracon AOTA-B201610S3R3-101-T | 0 | Keep this part, Raspberry Pi specifies it for the RP2350. [DigiKey](https://www.digikey.de/en/products/detail/abracon-llc/AOTA-B201610S3R3-101-T/25621527) sells it |
 | L2 | Cybermax CMLO252012F1R5MTT, 3.17 A | 340 | Enough for prototypes. For a big batch pick another 1.5 µH, 2.5 × 2.0 mm part with at least 1.5 A |
+| U8 | LSM6DS3TR-C | 18,000 | Fine (checked on 28 Dec 2026) |
 | J3 | Hirose FH12-14S-0.5SH(55) | 3,039 | Fine |
 | U2 | W25Q128JVSIQ | 8,951 | C97521 has no stock, so the list uses C113767. It is the same chip |

@@ -1537,7 +1537,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "5b330b73-990d-5687-b8e6-d3074978221c")
 		(property "Reference" "U8"
 			(at 45.72 49.53 0)
@@ -1781,7 +1781,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "cb0afb31-28ca-5018-b7e9-ba670feb17ed")
 		(property "Reference" "C60"
 			(at 85.09 38.1 0)
@@ -1881,7 +1881,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "4abedc5e-b517-5185-9453-7f1bb29e4cae")
 		(property "Reference" "C61"
 			(at 97.79 38.1 0)
